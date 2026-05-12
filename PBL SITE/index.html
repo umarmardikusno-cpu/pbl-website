@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="id" class="lang-id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panca Botani Lestari – Pertanian Hidroponik Modern</title>
+  <meta name="description" content="Panca Botani Lestari – Praktisi hidroponik terpercaya sejak 2016. Kebun sayur, jasa instalasi, dan pelatihan pertanian modern." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest:  '#1E4D1E',
+            leaf:    '#2D6A2D',
+            fern:    '#4A8C2A',
+            lime:    '#7AB730',
+            sky:     '#4DA6CC',
+            cream:   '#F7F9F0',
+            mist:    '#EBF2DE',
+            bark:    '#2A2A1E',
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body:    ['"DM Sans"', 'sans-serif'],
+            mono:    ['"Space Mono"', 'monospace'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="font-body bg-cream text-bark antialiased">
+
+  <!-- ═══════════════════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════════════════ -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+      <!-- Logo -->
+      <a href="#hero" class="flex items-center group">
+        <img src="PBL_Logo_Origin.png" alt="Logo Panca Botani Lestari" class="h-24 w-auto object-contain" />
+      </a>
+
+      <!-- Nav Links (desktop) -->
+      <ul class="hidden md:flex items-center gap-8 text-sm font-medium text-bark/70">
+        <li><a href="#about"    class="nav-link" data-scroll><span data-lang="id">Tentang Kami</span><span data-lang="en">About Us</span></a></li>
+        <li><a href="#why"      class="nav-link" data-scroll><span data-lang="id">Mengapa Hidroponik</span><span data-lang="en">Why Hydroponic</span></a></li>
+        <li><a href="#services" class="nav-link" data-scroll><span data-lang="id">Layanan</span><span data-lang="en">Services</span></a></li>
+        <li><a href="#clients"  class="nav-link" data-scroll><span data-lang="id">Klien</span><span data-lang="en">Clients</span></a></li>
+        <li><a href="#contact"  class="nav-link" data-scroll><span data-lang="id">Kontak</span><span data-lang="en">Contact</span></a></li>
+      </ul>
+
+      <!-- Lang Toggle + Mobile Menu -->
+      <div class="flex items-center gap-4">
+        <button id="langToggle" class="lang-toggle" aria-label="Toggle Language">
+          <span class="lang-option" id="langID">ID</span>
+          <span class="lang-divider">|</span>
+          <span class="lang-option" id="langEN">EN</span>
+        </button>
+
+        <!-- Mobile hamburger -->
+        <button id="mobileMenuBtn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Menu">
+          <span class="ham-line"></span>
+          <span class="ham-line"></span>
+          <span class="ham-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="mobile-menu hidden md:hidden bg-cream border-t border-leaf/10 px-6 py-4">
+      <ul class="flex flex-col gap-4 text-sm font-medium">
+        <li><a href="#about"    class="nav-link" data-scroll><span data-lang="id">Tentang Kami</span><span data-lang="en">About Us</span></a></li>
+        <li><a href="#why"      class="nav-link" data-scroll><span data-lang="id">Mengapa Hidroponik</span><span data-lang="en">Why Hydroponic</span></a></li>
+        <li><a href="#services" class="nav-link" data-scroll><span data-lang="id">Layanan</span><span data-lang="en">Services</span></a></li>
+        <li><a href="#clients"  class="nav-link" data-scroll><span data-lang="id">Klien</span><span data-lang="en">Clients</span></a></li>
+        <li><a href="#contact"  class="nav-link" data-scroll><span data-lang="id">Kontak</span><span data-lang="en">Contact</span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════════════════ -->
+  <section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
+
+    <!-- Background image -->
+    <div class="hero-bg absolute inset-0">
+      <img
+        src="https://plus.unsplash.com/premium_photo-1667509310394-692ece1c35b2?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D?auto=format&fit=crop&w=1800&q=80"
+        alt="Hydroponic farm"
+        class="w-full h-full object-cover"
+      />
+      <div class="hero-overlay absolute inset-0"></div>
+    </div>
+
+    <!-- Decorative circles -->
+    <div class="deco-circle deco-circle-1"></div>
+    <div class="deco-circle deco-circle-2"></div>
+
+    <!-- Content -->
+    <div class="relative z-10 max-w-7xl mx-auto px-6 pt-28 pb-20">
+      <div class="max-w-3xl">
+
+        <div class="hero-badge reveal-up" style="animation-delay:.1s">
+          <span class="font-mono text-xs tracking-widest text-lime uppercase">
+            <span data-lang="id">Est. 2016 · Bandung, Indonesia</span>
+            <span data-lang="en">Est. 2016 · Bandung, Indonesia</span>
+          </span>
+        </div>
+
+        <h1 class="font-display text-white mt-6 reveal-up" style="animation-delay:.2s">
+          <span class="block text-5xl md:text-7xl lg:text-8xl leading-none">
+            <span data-lang="id">Masa Depan</span>
+            <span data-lang="en">The Future</span>
+          </span>
+          <span class="block text-5xl md:text-7xl lg:text-8xl leading-none text-lime italic">
+            <span data-lang="id">Pertanian</span>
+            <span data-lang="en">of Farming</span>
+          </span>
+          <span class="block text-5xl md:text-7xl lg:text-8xl leading-none">
+            <span data-lang="id">Ada di Sini.</span>
+            <span data-lang="en">Starts Here.</span>
+          </span>
+        </h1>
+
+        <p class="mt-8 text-white/75 text-lg md:text-xl leading-relaxed max-w-xl reveal-up" style="animation-delay:.35s">
+          <span data-lang="id">Panca Botani Lestari — praktisi hidroponik yang mengelola kebun dari skala hobi hingga mitra supermarket, mendorong pertanian modern yang bersih dan berkelanjutan.</span>
+          <span data-lang="en">Panca Botani Lestari — hydroponic practitioners managing gardens from hobby scale to supermarket partners, driving clean and sustainable modern agriculture.</span>
+        </p>
+
+        <div class="flex flex-wrap gap-4 mt-10 reveal-up" style="animation-delay:.45s">
+          <a href="#services" data-scroll class="btn-primary">
+            <span data-lang="id">Jelajahi Layanan</span>
+            <span data-lang="en">Explore Services</span>
+            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#contact" data-scroll class="btn-ghost">
+            <span data-lang="id">Hubungi Kami</span>
+            <span data-lang="en">Contact Us</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/50 reveal-up" style="animation-delay:.6s">
+      <span class="font-mono text-xs tracking-widest uppercase">Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       STATS BAR
+  ═══════════════════════════════════════════════════════ -->
+  <section class="bg-leaf py-8">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-0 divide-y md:divide-y-0 md:divide-x divide-white/20">
+
+        <div class="stat-item text-center py-2 md:py-0">
+          <div class="font-mono text-3xl font-bold text-white">2016</div>
+          <div class="text-white/60 text-sm mt-1">
+            <span data-lang="id">Berdiri sejak</span>
+            <span data-lang="en">Founded</span>
+          </div>
+        </div>
+
+        <div class="stat-item text-center py-2 md:py-0">
+          <div class="font-mono text-3xl font-bold text-lime">15+</div>
+          <div class="text-white/60 text-sm mt-1">
+            <span data-lang="id">Klien Institusi</span>
+            <span data-lang="en">Institutional Clients</span>
+          </div>
+        </div>
+
+        <div class="stat-item text-center py-2 md:py-0">
+          <div class="font-mono text-3xl font-bold text-white">20–30</div>
+          <div class="text-white/60 text-sm mt-1">
+            <span data-lang="id">Hari Panen</span>
+            <span data-lang="en">Days to Harvest</span>
+          </div>
+        </div>
+
+        <div class="stat-item text-center py-2 md:py-0">
+          <div class="font-mono text-3xl font-bold text-lime">100%</div>
+          <div class="text-white/60 text-sm mt-1">
+            <span data-lang="id">Bebas Pestisida Tanah</span>
+            <span data-lang="en">Soil-Pesticide Free</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════════════════════ -->
+  <section id="about" class="section-padding">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+
+        <!-- Images collage -->
+        <div class="relative h-[480px] reveal-left">
+          <img
+            src="https://plus.unsplash.com/premium_photo-1667509309170-e3ab070da027?q=80&w=872&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D?auto=format&fit=crop&w=700&q=80"
+            alt="Hydroponic greenhouse rows"
+            class="collage-img collage-main rounded-2xl shadow-2xl"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=400&q=80"
+            alt="Close-up hydroponic lettuce"
+            class="collage-img collage-accent rounded-xl shadow-xl border-4 border-cream"
+          />
+          <div class="collage-badge">
+            <span class="font-mono text-xs font-bold text-leaf">
+              <span data-lang="id">Sejak 2016</span>
+              <span data-lang="en">Since 2016</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Text -->
+        <div class="reveal-right">
+          <div class="section-label">
+            <span data-lang="id">Siapa Kami</span>
+            <span data-lang="en">Who We Are</span>
+          </div>
+
+          <h2 class="section-title mt-3">
+            <span data-lang="id">Praktisi Hidroponik<br/><em>Berpengalaman</em></span>
+            <span data-lang="en">Experienced Hydroponic<br/><em>Practitioners</em></span>
+          </h2>
+
+          <p class="body-text mt-6">
+            <span data-lang="id">Kami adalah praktisi hidroponik yang mengelola kebun mulai dari skala hobi hingga mitra supermarket. Sejak 2016, kami telah fokus pada pertanian modern dan pemberdayaan masyarakat.</span>
+            <span data-lang="en">We are hydroponic practitioners who manage gardens from hobby scale to supermarket partners. Since 2016, we have focused on modern agriculture and community empowerment.</span>
+          </p>
+
+          <p class="body-text mt-4">
+            <span data-lang="id">Pada tahun 2017, kami mulai membangun kebun dan bermitra dengan para petani. Dalam upaya pemberdayaan, kami menyelenggarakan berbagai pelatihan, seminar, dan sesi pendampingan untuk kelompok, perusahaan, dan individu di masyarakat.</span>
+            <span data-lang="en">In 2017, we began establishing gardens and partnering with farmers. In our empowerment efforts, we conduct numerous trainings, seminars, and mentoring sessions for groups, companies, and individuals in the community.</span>
+          </p>
+
+          <!-- Vision & Mission cards -->
+          <div class="grid grid-cols-2 gap-4 mt-8">
+            <div class="vm-card vm-card-vision">
+              <div class="vm-icon">🌱</div>
+              <h3 class="font-display font-bold text-white text-lg">
+                <span data-lang="id">Visi</span>
+                <span data-lang="en">Vision</span>
+              </h3>
+              <ul class="mt-2 space-y-1.5 text-white/80 text-sm">
+                <li>
+                  <span data-lang="id">Membangun industri hidroponik</span>
+                  <span data-lang="en">Building a hydroponic industry</span>
+                </li>
+                <li>
+                  <span data-lang="id">Menciptakan lebih banyak petani hidroponik</span>
+                  <span data-lang="en">Creating more hydroponic farmers</span>
+                </li>
+                <li>
+                  <span data-lang="id">Mendidik masyarakat tentang pentingnya sayuran hidroponik</span>
+                  <span data-lang="en">Educating the public about hydroponic vegetables</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="vm-card vm-card-mission">
+              <div class="vm-icon">🎯</div>
+              <h3 class="font-display font-bold text-white text-lg">
+                <span data-lang="id">Misi</span>
+                <span data-lang="en">Mission</span>
+              </h3>
+              <p class="mt-2 text-white/80 text-sm">
+                <span data-lang="id">Membangun kesadaran di kalangan masyarakat Indonesia tentang pentingnya makanan sehat.</span>
+                <span data-lang="en">Building awareness among Indonesian people about the importance of healthy food.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       WHY HYDROPONIC — BENEFITS
+  ═══════════════════════════════════════════════════════ -->
+  <section id="why" class="section-padding bg-mist relative overflow-hidden">
+
+    <!-- BG decoration -->
+    <div class="section-leaf-deco"></div>
+
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+
+      <div class="text-center reveal-up">
+        <div class="section-label mx-auto">
+          <span data-lang="id">Keunggulan Teknologi</span>
+          <span data-lang="en">Technology Advantage</span>
+        </div>
+        <h2 class="section-title mt-3">
+          <span data-lang="id">Mengapa <em>Hidroponik?</em></span>
+          <span data-lang="en">Why <em>Hydroponic?</em></span>
+        </h2>
+        <p class="body-text max-w-2xl mx-auto mt-4">
+          <span data-lang="id">Hidroponik telah menjadi pilihan utama dalam pertanian modern karena kemampuannya mengatasi keterbatasan lahan dan sumber daya. Sistem ini menumbuhkan tanaman dalam larutan nutrisi tanpa menggunakan tanah.</span>
+          <span data-lang="en">Hydroponics has become a primary choice in modern agriculture due to its ability to overcome land and resource constraints. This system grows plants in a nutrient solution without using soil.</span>
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-14">
+
+        <!-- Benefit cards -->
+        <div class="benefit-card reveal-up" style="animation-delay:.1s">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+          </div>
+          <h3 class="benefit-title">
+            <span data-lang="id">Pertumbuhan Lebih Cepat & Hasil Panen Melimpah</span>
+            <span data-lang="en">Faster Growth & Abundant Yields</span>
+          </h3>
+          <p class="benefit-desc">
+            <span data-lang="id">Panen dalam 20–30 hari dengan hasil yang konsisten dan melimpah sepanjang tahun.</span>
+            <span data-lang="en">Harvest within 20–30 days with consistent and abundant results year-round.</span>
+          </p>
+        </div>
+
+        <div class="benefit-card reveal-up" style="animation-delay:.18s">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3 class="benefit-title">
+            <span data-lang="id">Efisiensi Penggunaan Lahan</span>
+            <span data-lang="en">Land Use Efficiency</span>
+          </h3>
+          <p class="benefit-desc">
+            <span data-lang="id">Ideal untuk lahan terbatas — dari rooftop hingga area indoor. Tidak membutuhkan tanah pertanian luas.</span>
+            <span data-lang="en">Ideal for limited spaces — from rooftops to indoor areas. No need for large agricultural land.</span>
+          </p>
+        </div>
+
+        <div class="benefit-card reveal-up" style="animation-delay:.26s">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3 class="benefit-title">
+            <span data-lang="id">Lebih Bersih & Ramah Lingkungan</span>
+            <span data-lang="en">Cleaner & Environmentally Friendly</span>
+          </h3>
+          <p class="benefit-desc">
+            <span data-lang="id">Tanpa pestisida tanah, bebas kontaminasi, dan ramah lingkungan untuk produksi pangan yang lebih sehat.</span>
+            <span data-lang="en">No soil pesticides, free from contamination, and eco-friendly for healthier food production.</span>
+          </p>
+        </div>
+
+        <div class="benefit-card reveal-up" style="animation-delay:.34s">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          </div>
+          <h3 class="benefit-title">
+            <span data-lang="id">Hemat Air & Nutrisi</span>
+            <span data-lang="en">Save Water & Nutrients</span>
+          </h3>
+          <p class="benefit-desc">
+            <span data-lang="id">Sistem sirkulasi air efisien menggunakan hingga 90% lebih sedikit air dibanding pertanian konvensional.</span>
+            <span data-lang="en">Efficient water circulation system uses up to 90% less water compared to conventional farming.</span>
+          </p>
+        </div>
+
+        <div class="benefit-card reveal-up" style="animation-delay:.42s">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3 class="benefit-title">
+            <span data-lang="id">Fleksibilitas Waktu & Lokasi</span>
+            <span data-lang="en">Flexibility of Time & Location</span>
+          </h3>
+          <p class="benefit-desc">
+            <span data-lang="id">Dapat diterapkan di mana saja dan kapan saja — dari kebun rumahan hingga skala produksi komersial.</span>
+            <span data-lang="en">Can be implemented anywhere, anytime — from home gardens to commercial production scale.</span>
+          </p>
+        </div>
+
+        <!-- CTA card -->
+        <div class="benefit-card benefit-card-cta reveal-up" style="animation-delay:.5s">
+          <p class="text-white/80 text-sm leading-relaxed">
+            <span data-lang="id">Media tanam rockwool dan nutrisi AB Mix memastikan tanaman tumbuh optimal tanpa tanah.</span>
+            <span data-lang="en">Rockwool growing media and AB Mix nutrients ensure optimal plant growth without soil.</span>
+          </p>
+          <a href="#contact" data-scroll class="mt-6 inline-flex items-center gap-2 text-lime font-semibold text-sm group">
+            <span data-lang="id">Pelajari Lebih Lanjut</span>
+            <span data-lang="en">Learn More</span>
+            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       SERVICES
+  ═══════════════════════════════════════════════════════ -->
+  <section id="services" class="section-padding">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal-up">
+        <div>
+          <div class="section-label">
+            <span data-lang="id">Apa yang Kami Tawarkan</span>
+            <span data-lang="en">What We Offer</span>
+          </div>
+          <h2 class="section-title mt-3">
+            <span data-lang="id">Layanan <em>Kami</em></span>
+            <span data-lang="en">Our <em>Services</em></span>
+          </h2>
+        </div>
+        <p class="body-text max-w-sm text-right hidden md:block">
+          <span data-lang="id">Tiga pilar layanan kami untuk mendukung ekosistem hidroponik Indonesia.</span>
+          <span data-lang="en">Three service pillars to support Indonesia's hydroponic ecosystem.</span>
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Service 1: Vegetable Garden -->
+        <div class="service-card reveal-up" style="animation-delay:.1s">
+          <div class="service-img-wrap">
+            <img
+              src="https://horti-generation.com/wp-content/uploads/2023/09/P1220541-730x506.jpg"
+              alt="Hydroponic vegetable garden"
+              class="service-img"
+            />
+            <div class="service-img-overlay"></div>
+            <div class="service-number">01</div>
+          </div>
+          <div class="service-body">
+            <div class="service-icon-pill">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 000 20 10 10 0 000-20z"/><path d="M12 8v4l3 3"/></svg>
+            </div>
+            <h3 class="service-title">
+              <span data-lang="id">Kebun Sayur Hidroponik</span>
+              <span data-lang="en">Hydroponic Vegetable Garden</span>
+            </h3>
+            <p class="service-desc">
+              <span data-lang="id">Metode budidaya menggunakan air kaya nutrisi tanpa tanah, ideal untuk lahan terbatas. Menanam kale, bayam, dan sawi dengan media rockwool dan nutrisi AB Mix. Waktu panen 20–30 hari.</span>
+              <span data-lang="en">A cultivation method using nutrient-rich water without soil, ideal for limited spaces. Growing kale, spinach, and mustard greens with rockwool media and AB Mix nutrients. Harvest time 20–30 days.</span>
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">Kale</span>
+              <span class="service-tag">Bayam / Spinach</span>
+              <span class="service-tag">Sawi / Mustard</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 2: Training -->
+        <div class="service-card reveal-up" style="animation-delay:.2s">
+          <div class="service-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=80"
+              alt="Training and seminar"
+              class="service-img"
+            />
+            <div class="service-img-overlay"></div>
+            <div class="service-number">02</div>
+          </div>
+          <div class="service-body">
+            <div class="service-icon-pill">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <h3 class="service-title">
+              <span data-lang="id">Pelatihan & Seminar</span>
+              <span data-lang="en">Training & Seminar</span>
+            </h3>
+            <p class="service-desc">
+              <span data-lang="id">Sebagai wujud komitmen memajukan pertanian, kami menyelenggarakan pelatihan dan seminar. Telah melatih banyak profesional muda dan membantu pensiunan menemukan hobi atau bisnis di sektor pertanian modern.</span>
+              <span data-lang="en">As part of our commitment to advancing agriculture, we organize various trainings and seminars. We have trained many young professionals and helped retirees find a hobby or business in this modern agricultural sector.</span>
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">
+                <span data-lang="id">Workshop</span>
+                <span data-lang="en">Workshop</span>
+              </span>
+              <span class="service-tag">
+                <span data-lang="id">Pendampingan</span>
+                <span data-lang="en">Mentoring</span>
+              </span>
+              <span class="service-tag">PKL / Magang</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 3: Installation -->
+        <div class="service-card reveal-up" style="animation-delay:.3s">
+          <div class="service-img-wrap">
+            <img
+              src="https://5.imimg.com/data5/SELLER/Default/2023/6/314853118/YJ/AE/AK/80173191/hydroponic-based-vertical-farming-service.jpg?auto=format&fit=crop&w=600&q=80"
+              alt="Hydroponic installation"
+              class="service-img"
+            />
+            <div class="service-img-overlay"></div>
+            <div class="service-number">03</div>
+          </div>
+          <div class="service-body">
+            <div class="service-icon-pill">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3 class="service-title">
+              <span data-lang="id">Jasa Instalasi</span>
+              <span data-lang="en">Installation Service</span>
+            </h3>
+            <p class="service-desc">
+              <span data-lang="id">Melalui kerja sama dengan instansi pemerintah, kami aktif terlibat dalam penciptaan taman modern di berbagai wilayah. Mulai dari rak sederhana untuk TK hingga pembangunan rumah kaca modern untuk produksi.</span>
+              <span data-lang="en">Through collaboration with government agencies, we are actively involved in creating modern gardens in various regions. From simple shelves for kindergartens to construction of modern screenhouses for production.</span>
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">
+                <span data-lang="id">Rumah Kaca</span>
+                <span data-lang="en">Screenhouse</span>
+              </span>
+              <span class="service-tag">
+                <span data-lang="id">Sistem NFT</span>
+                <span data-lang="en">NFT System</span>
+              </span>
+              <span class="service-tag">
+                <span data-lang="id">Konsultasi</span>
+                <span data-lang="en">Consultation</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       PRODUCTS / GALLERY BANNER
+  ═══════════════════════════════════════════════════════ -->
+  <section class="relative py-24 overflow-hidden">
+    <div class="parallax-strip">
+      <img
+        src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=1800&q=80"
+        alt="Hydroponic pipe system"
+        class="strip-bg"
+      />
+      <div class="strip-overlay"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-6 text-center text-white reveal-up">
+      <h2 class="font-display text-4xl md:text-6xl font-bold leading-tight">
+        <span data-lang="id">Hasil Panen <em class="text-lime">Segar</em>,<br/>Langsung dari Kebun</span>
+        <span data-lang="en">Fresh <em class="text-lime">Harvest</em>,<br/>Straight from the Garden</span>
+      </h2>
+      <p class="mt-6 text-white/75 text-lg max-w-xl mx-auto">
+        <span data-lang="id">Sayuran hidroponik kami tumbuh dalam sistem tertutup yang higienis, bebas dari kotoran tanah dan hama konvensional.</span>
+        <span data-lang="en">Our hydroponic vegetables grow in a hygienic closed system, free from soil contamination and conventional pests.</span>
+      </p>
+      <div class="strip-stats mt-12 grid grid-cols-3 gap-8 max-w-lg mx-auto">
+        <div>
+          <div class="font-mono text-2xl font-bold text-lime">Kale</div>
+          <div class="text-white/60 text-xs mt-1">
+            <span data-lang="id">Sayuran Unggulan</span>
+            <span data-lang="en">Featured Greens</span>
+          </div>
+        </div>
+        <div>
+          <div class="font-mono text-2xl font-bold text-lime">
+            <span data-lang="id">Bayam</span>
+            <span data-lang="en">Spinach</span>
+          </div>
+          <div class="text-white/60 text-xs mt-1">
+            <span data-lang="id">Produksi Harian</span>
+            <span data-lang="en">Daily Production</span>
+          </div>
+        </div>
+        <div>
+          <div class="font-mono text-2xl font-bold text-lime">
+            <span data-lang="id">Sawi</span>
+            <span data-lang="en">Mustard</span>
+          </div>
+          <div class="text-white/60 text-xs mt-1">
+            <span data-lang="id">& Banyak Lagi</span>
+            <span data-lang="en">& Many More</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       CLIENTS
+  ═══════════════════════════════════════════════════════ -->
+  <section id="clients" class="section-padding bg-mist">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="text-center reveal-up">
+        <div class="section-label mx-auto">
+          <span data-lang="id">Dipercaya Oleh</span>
+          <span data-lang="en">Trusted By</span>
+        </div>
+        <h2 class="section-title mt-3">
+          <span data-lang="id">Klien &amp; Mitra <em>Kami</em></span>
+          <span data-lang="en">Our Clients &amp; <em>Partners</em></span>
+        </h2>
+        <p class="body-text max-w-xl mx-auto mt-4">
+          <span data-lang="id">Dipercaya oleh lembaga perbankan, universitas, instansi pemerintah, dan mitra agrikultur terkemuka di Indonesia.</span>
+          <span data-lang="en">Trusted by banking institutions, universities, government agencies, and leading agricultural partners across Indonesia.</span>
+        </p>
+      </div>
+
+      <div class="clients-grid mt-14 reveal-up" style="animation-delay:.2s">
+        <div class="client-logo-card">Bank Indonesia</div>
+        <div class="client-logo-card">Bank BRI</div>
+        <div class="client-logo-card">DKP3 Bandung</div>
+        <div class="client-logo-card">Trubus</div>
+        <div class="client-logo-card">DKPP Kota Bandung</div>
+        <div class="client-logo-card">IPB Bogor</div>
+        <div class="client-logo-card">Universitas Padjadjaran</div>
+        <div class="client-logo-card">Universitas Pekalongan</div>
+        <div class="client-logo-card">Mercu Buana</div>
+        <div class="client-logo-card">UNS Surakarta</div>
+        <div class="client-logo-card">YBM BRILiaN</div>
+        <div class="client-logo-card client-more">
+          <span data-lang="id">+ Banyak Lagi</span>
+          <span data-lang="en">+ Many More</span>
+        </div>
+      </div>
+
+      <!-- Certificates note -->
+      <div class="mt-14 text-center reveal-up" style="animation-delay:.3s">
+        <div class="cert-badge inline-flex items-center gap-3 bg-white rounded-xl px-6 py-4 shadow-sm border border-leaf/10">
+          <span class="text-2xl">🏆</span>
+          <p class="text-sm text-bark/70">
+            <span data-lang="id"><strong class="text-leaf">Charlie Tjendapati</strong> — Narasumber & Pembicara Seminar Hidroponik bersertifikat dari berbagai lembaga nasional.</span>
+            <span data-lang="en"><strong class="text-leaf">Charlie Tjendapati</strong> — Certified Hydroponics Seminar Speaker & Resource Person from various national institutions.</span>
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════════════════════════ -->
+  <section id="contact" class="section-padding">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="grid md:grid-cols-2 gap-16 items-start">
+
+        <!-- Left: Info -->
+        <div class="reveal-left">
+          <div class="section-label">
+            <span data-lang="id">Mari Terhubung</span>
+            <span data-lang="en">Let's Connect</span>
+          </div>
+          <h2 class="section-title mt-3">
+            <span data-lang="id">Hubungi <em>Kami</em></span>
+            <span data-lang="en">Contact <em>Us</em></span>
+          </h2>
+          <p class="body-text mt-5">
+            <span data-lang="id">Tertarik untuk memulai kebun hidroponik, menghadiri pelatihan, atau membutuhkan jasa instalasi? Kami siap membantu Anda.</span>
+            <span data-lang="en">Interested in starting a hydroponic garden, attending training, or need installation services? We are ready to help you.</span>
+          </p>
+
+          <!-- Contact details -->
+          <div class="mt-8 space-y-5">
+
+            <div class="contact-info-row">
+              <div class="contact-icon-wrap">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-leaf">
+                  <span data-lang="id">Lokasi Kebun</span>
+                  <span data-lang="en">Farm Location</span>
+                </div>
+                <div class="text-bark/70 text-sm mt-0.5">Bandung, Jawa Barat, Indonesia</div>
+              </div>
+            </div>
+
+            <div class="contact-info-row">
+              <div class="contact-icon-wrap">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.22 1.18 2 2 0 012.18 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-leaf">WhatsApp / Phone</div>
+                <div class="text-bark/70 text-sm mt-0.5">
+                  <span data-lang="id">Hubungi via WhatsApp Business</span>
+                  <span data-lang="en">Contact via WhatsApp Business</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-info-row">
+              <div class="contact-icon-wrap">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-leaf">Instagram</div>
+                <div class="text-bark/70 text-sm mt-0.5">@pancabotanilestari</div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Image -->
+          <div class="mt-10 rounded-2xl overflow-hidden shadow-lg h-48">
+            <img
+              src="https://www.treehugger.com/thmb/Q8-Osd0Cyb9E20l-_H6fpSKwCbs=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-1134349969-01bc03cf4fd94023b07a47266f232e64.jpg"
+              alt="Hydroponic farm close-up"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="reveal-right">
+          <form id="contactForm" class="contact-form" novalidate>
+
+            <div class="form-group">
+              <label class="form-label" for="name">
+                <span data-lang="id">Nama Lengkap</span>
+                <span data-lang="en">Full Name</span>
+              </label>
+              <input
+                type="text" id="name" name="name" required
+                class="form-input"
+                placeholder=""
+                data-placeholder-id="Nama Anda"
+                data-placeholder-en="Your Name"
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">Email</label>
+              <input
+                type="email" id="email" name="email" required
+                class="form-input"
+                placeholder=""
+                data-placeholder-id="email@example.com"
+                data-placeholder-en="email@example.com"
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="interest">
+                <span data-lang="id">Tertarik pada</span>
+                <span data-lang="en">Interested in</span>
+              </label>
+              <select id="interest" name="interest" class="form-input">
+                <option value="" disabled selected></option>
+                <option value="garden" data-lang="id">Kebun Sayur Hidroponik</option>
+                <option value="garden" data-lang="en">Hydroponic Vegetable Garden</option>
+                <option value="training" data-lang="id">Pelatihan & Seminar</option>
+                <option value="training" data-lang="en">Training & Seminar</option>
+                <option value="install" data-lang="id">Jasa Instalasi</option>
+                <option value="install" data-lang="en">Installation Service</option>
+                <option value="intern" data-lang="id">Magang / PKL</option>
+                <option value="intern" data-lang="en">Internship / Field Practice</option>
+                <option value="other" data-lang="id">Lainnya</option>
+                <option value="other" data-lang="en">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">
+                <span data-lang="id">Pesan</span>
+                <span data-lang="en">Message</span>
+              </label>
+              <textarea
+                id="message" name="message" rows="4" required
+                class="form-input resize-none"
+                placeholder=""
+                data-placeholder-id="Ceritakan kebutuhan Anda..."
+                data-placeholder-en="Tell us about your needs..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary w-full justify-center mt-2">
+              <span data-lang="id">Kirim Pesan</span>
+              <span data-lang="en">Send Message</span>
+              <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+
+            <!-- Success message -->
+            <div id="formSuccess" class="form-success hidden mt-4">
+              <svg class="w-5 h-5 text-leaf" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              <span data-lang="id">Pesan berhasil dikirim! Kami akan segera menghubungi Anda.</span>
+              <span data-lang="en">Message sent successfully! We will contact you shortly.</span>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════════════ -->
+ <footer class="bg-forest text-white py-14">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="grid md:grid-cols-3 gap-12">
+
+        <!-- Brand -->
+        <div>
+          <img src="PBL_Logo_Origin.png" alt="Logo Panca Botani Lestari" class="h-20 w-auto object-contain mb-5" />
+          <p class="text-white/50 text-sm leading-relaxed max-w-xs">
+            <span data-lang="id">Praktisi hidroponik terpercaya sejak 2016. Mendorong pertanian modern dan pemberdayaan masyarakat Indonesia.</span>
+            <span data-lang="en">Trusted hydroponics practitioner since 2016. Promoting modern agriculture and Indonesian community empowerment.</span>
+          </p>
+        </div>
+
+        <!-- Links -->
+        <div>
+          <h4 class="font-semibold text-white/80 mb-4 uppercase tracking-widest text-xs">
+            <span data-lang="id">Navigasi</span>
+            <span data-lang="en">Navigation</span>
+          </h4>
+          <ul class="space-y-2 text-sm text-white/50">
+            <li><a href="#about" data-scroll class="hover:text-lime transition-colors"><span data-lang="id">Tentang Kami</span><span data-lang="en">About Us</span></a></li>
+            <li><a href="#why"   data-scroll class="hover:text-lime transition-colors"><span data-lang="id">Mengapa Hidroponik</span><span data-lang="en">Why Hydroponic</span></a></li>
+            <li><a href="#services" data-scroll class="hover:text-lime transition-colors"><span data-lang="id">Layanan</span><span data-lang="en">Services</span></a></li>
+            <li><a href="#clients"  data-scroll class="hover:text-lime transition-colors"><span data-lang="id">Klien</span><span data-lang="en">Clients</span></a></li>
+            <li><a href="#contact"  data-scroll class="hover:text-lime transition-colors"><span data-lang="id">Kontak</span><span data-lang="en">Contact</span></a></li>
+          </ul>
+        </div>
+
+        <!-- Tagline -->
+        <div>
+          <h4 class="font-semibold text-white/80 mb-4 uppercase tracking-widest text-xs">
+            <span data-lang="id">Komitmen Kami</span>
+            <span data-lang="en">Our Commitment</span>
+          </h4>
+          <blockquote class="text-white/50 text-sm italic leading-relaxed border-l-2 border-lime pl-4">
+            <span data-lang="id">"Membangun kesadaran di kalangan masyarakat Indonesia tentang pentingnya makanan sehat."</span>
+            <span data-lang="en">"Building awareness among Indonesian people about the importance of healthy food."</span>
+          </blockquote>
+        </div>
+
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/30">
+        <span>© 2024 Panca Botani Lestari. 
+          <span data-lang="id">Seluruh hak dilindungi.</span>
+          <span data-lang="en">All rights reserved.</span>
+        </span>
+        <span class="font-mono">
+          <span data-lang="id">Dibangun untuk masa depan pertanian Indonesia.</span>
+          <span data-lang="en">Built for the future of Indonesian agriculture.</span>
+        </span>
+      </div>
+
+    </div>
+  </footer>
+  <!-- Back to top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
