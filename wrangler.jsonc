@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pbl-website",
+  "compatibility_date": "2026-05-12",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "PBL SITE"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
